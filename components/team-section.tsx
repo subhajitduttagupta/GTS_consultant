@@ -91,30 +91,33 @@ const TeamSection = () => {
   })
 
   const team = [
-    {
-      name: "SOMA CHAKRABORTY",
-      position: "Co-Founder",
-
-      image: "/images/soma.jpeg",
-    },
+    
     {
       name: "ABHIRUP BHATTACHARYA",
-      position: "Co-Founder",
+      position: "Founder & Director - Business Growth & Engineering Solutions, & Electrical Systems Innovation",
 
       image: "/images/Abhirup.jpeg",
     },
     {
       name: "HEMANTA DAWN",
-      position: "Chief Technical Officer",
+      position: "General Manager - Engineering, Installation & Commissioning (E&I Systems)",
 
       image: "/images/Hemanta.png",
     },
     {
       name: "S. S. GUPTA",
-      position: "Engineering Manager",
+      position: "Chief Technical Officer (CTO) - Electrical, Instrumentation & Control Systems",
 
       image: "/images/S S Gupta.png",
     },
+    {
+      name: "Mr Shakti Chakraborty",
+      position: "Principal Consultant of Process Engineering & System Design (E&I Integration)",
+
+      image: "/images/Mr_Shakti_Chakraborty.png",
+    },
+    
+
   ]
 
   return (
