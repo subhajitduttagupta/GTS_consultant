@@ -111,13 +111,23 @@ const TeamSection = () => {
       image: "/images/S S Gupta.png",
     },
     {
-      name: "Mr Shakti Chakraborty",
+      name: "Shakti Chakraborty",
       position: "Principal Consultant of Process Engineering & System Design (E&I Integration)",
 
       image: "/images/Mr_Shakti_Chakraborty.png",
     },
-    
+    {
+      name: "Abakash Das",
+      position: "Automation Design Architect",
 
+      image: "/images/Abokash.png",
+    },
+    {
+      name: "Subhajit Duttagupta",
+      position: "IIOT Architect and Data Integration specialist",
+
+      image: "/images/Subhajit_Duttagupta.png",
+    }
   ]
 
   return (
