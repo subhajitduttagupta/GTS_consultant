@@ -86,7 +86,6 @@ const AboutCTA = () => {
               <Phone className="h-6 w-6 mr-3" />
               <div className="text-left">
                 <div className="font-semibold">Call Us</div>
-                <div className="opacity-90">+91 94336 63312</div>
                 <div className="opacity-90">+91 98308 87070</div>
               </div>
             </div>
