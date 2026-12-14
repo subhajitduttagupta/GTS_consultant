@@ -121,12 +121,6 @@ const TeamSection = () => {
       position: "Automation Design Architect",
 
       image: "/images/Abokash.png",
-    },
-    {
-      name: "Subhajit Duttagupta",
-      position: "IIOT Architect and Data Integration specialist",
-
-      image: "/images/Subhajit_Duttagupta.png",
     }
   ]
 
