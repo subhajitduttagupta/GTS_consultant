@@ -93,7 +93,6 @@ const ModernCTA = () => {
               <Phone className="h-6 w-6 lg:h-8 lg:w-8 mb-3 lg:mb-4 text-cyan-400" />
               <div className="font-semibold text-base lg:text-lg mb-2">Call Us</div>
               <div className="opacity-90 text-center text-sm lg:text-base">
-                <div>+91 94336 63312</div>
                 <div>+91 98308 87070</div>
                 <div className="text-xs lg:text-sm mt-1">Mon-Fri 9AM-6PM IST</div>
               </div>
