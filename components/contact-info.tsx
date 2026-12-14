@@ -18,7 +18,7 @@ const ContactInfo = () => {
     {
       icon: <Phone className="h-10 w-10 text-blue-600" />,
       title: "Phone",
-      details: ["+91 94336 63312", "+91 98308 87070"],
+      details: ["+91 98308 87070"],
     },
     {
       icon: <Mail className="h-10 w-10 text-blue-600" />,
